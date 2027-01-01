@@ -1,4 +1,4 @@
-# 🎙️ VoC Copilot: Evidence-Backed Product Intelligence
+# 🎙️ Voice Of Customer Copilot
 
 > Turn messy customer feedback in **English, Hindi, and Hinglish** into **evidence-backed product decisions**, from raw CSV to an approved roadmap and PDF report, with every insight traceable to a real customer quote.
 
